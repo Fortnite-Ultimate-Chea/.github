@@ -28,7 +28,8 @@
   <img src="https://img.shields.io/badge/BUILD-AWARE-7C4DFF?style=for-the-badge">
   <img src="https://img.shields.io/badge/PROFILES-FF00D4?style=for-the-badge">
 </p>
-<img width="1280" height="678" alt="image" src="https://github.com/user-attachments/assets/286cf455-77db-455c-9bd6-cf42971a0e95" />
+<img width="1280" height="677" alt="image" src="https://github.com/user-attachments/assets/ca4c2ae2-5f73-4ae9-90bd-03c2671ed5c2" />
+
 
 <h2 align="center">✦ BUILDS CHANGE // READS HOLD ✦</h2>
 
